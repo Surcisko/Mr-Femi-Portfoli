@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8bbfc9;
+  --color-secondary: #0d7e9b;
+
+  --color-btnColor: #fff780;
+}
+
+@layer components {
+  .btn-small {
+    @apply bg-btnColor hover:bg-primary/90 transition-colors px-6 py-2 md:px-3 lg:px-6 rounded-full  text-black font-semibold cursor-pointer;
+  }
+
+  .btn-medium {
+    @apply bg-btnColor hover:bg-primary/90 transition-colors px-6 py-3 md:px-3 lg:px-12 rounded-full  text-black font-semibold cursor-pointer;
+  }
+
+  .btn-large {
+    @apply bg-btnColor hover:bg-primary/90 transition-colors w-full py-4 rounded-full  text-black font-semibold cursor-pointer;
+  }
+
+  .outline {
+    @apply bg-transparent border border-btnColor hover:bg-white transition-colors text-btnColor hover:text-black hover:border-white;
+  }
+}
+
+body {
+  background-color: rgb(28, 45, 49);
+  background-image: url(./assets/abstract-digital-grid-black-background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: 400; */
+  font-style: normal;
+}
